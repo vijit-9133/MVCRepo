@@ -6,6 +6,8 @@ using Microsoft.EntityFrameworkCore;
 
 namespace EmptyControllerPro.Repository
 {
+    // ttemptign jfnvjnvj;nvvnn
+    // ttemptign jfnvjnvj;nvvnn
     public class ManufacturerRepository : ICarMan<Manufacturer>
     {
         private readonly CarManContext _context;

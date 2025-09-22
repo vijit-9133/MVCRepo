@@ -15,5 +15,6 @@ namespace EmptyControllerPro.Models
         //Navigation property
         public Manufacturer? Manufacturer { get; set; }
 
-    }
+    }// ttemptign jfnvjnvj;nvvnn
+    // ttemptign jfnvjnvj;nvvnn
 }
